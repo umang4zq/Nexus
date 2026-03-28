@@ -1,0 +1,1 @@
+- [x] `login_screen.dart` — email/password login UI + Firebase Auth
