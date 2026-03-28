@@ -1,0 +1,83 @@
+name: nexus
+description: A shared knowledge and personal productivity app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.0
+  firebase_storage: ^11.6.0
+
+  # Notifications
+  onesignal_flutter: ^5.1.2
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.4
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # In-app browser
+  flutter_inappwebview: ^6.0.0
+
+  # AI / Claude API
+  http: ^1.2.1
+
+  # PDF viewer
+  flutter_pdfview: ^1.3.2
+
+  # Image picker
+  image_picker: ^1.0.7
+
+  # File picker (for PDFs/docs)
+  file_picker: ^8.0.0+1
+
+  # Local storage
+  shared_preferences: ^2.2.3
+
+  # URL launcher fallback
+  url_launcher: ^6.2.5
+
+  # UI extras
+  cached_network_image: ^3.3.1
+  timeago: ^3.6.1
+  flutter_svg: ^2.0.10+1
+  shimmer: ^3.0.0
+  fluttertoast: ^8.2.4
+
+  # Icons
+  cupertino_icons: ^1.0.6
+  lucide_icons: ^0.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.3.9
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
